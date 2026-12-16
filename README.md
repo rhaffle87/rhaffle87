@@ -5,7 +5,7 @@
 <br/>
 
 <a href="https://github.com/rhaffle87">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1200&color=38BDF8&center=true&vCenter=true&width=750&lines=What+a+guy+he+is.;Telecom+student+by+day%2C+Stack+Overflow+warrior+by+night.;25%25+human%2C+75%25+AI.;I+bring+the+idea.+AI+helps+build+it.;My+code+works.+Do+not+ask+how.;Currently+debugging+a+problem+I+created+myself." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1200&color=38BDF8&center=true&vCenter=true&width=750&lines=Telecom+student+by+day%2C+Stack+Overflow+warrior+by+night.;I+bring+the+idea.+AI+helps+build+it.;My+code+works.+Do+not+ask+how." alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -16,39 +16,31 @@
 
 <br/>
 
-**Just a guy building things, occasionally with artificial intelligence.**
+**Regular dude building things**
 
 </div>
 
 ---
 
-## 🧍 Who Even Is This Guy?
+## 🧍 Who Is This ?
 
 ```yaml
 name: Rafli Alif
-species: Human Being
 occupation: Telecommunications Engineering Student @ ITS
 side_quest: Lab Assistant @ Telecommunication Network Laboratory
-development_team: 25% Human, 75% AI
-special_ability: Turning a 5-minute fix into a 6-hour side quest
-weakness:
-  - One missing semicolon
-  - Unread documentation
-  - "It works on my machine"
-  - Wi-Fi with commitment issues
 ```
 
-I'm a telecommunications engineering student who enjoys networking, radio navigation, Linux servers, and building software.
+I'm a telecommunications engineering student who enjoys networking, Linux servers, and building software.
 
 I like experimenting with new technologies and using AI as a development partner—from brainstorming and research to implementation and debugging.
 
-I like understanding how things work under the hood. Unfortunately, sometimes the hood won't open.
+I like understanding how things work under the hood.
 
 **My development cycle:**
 
 `Have an idea` → `Start project` → `Ask AI for help` → `Add unnecessary complexity` → `Google error message` → `Fix one thing, break three` → `Call it a learning experience`
 
-No corporate buzzwords. No fake 10x engineer energy. Just one guy, several terminals, AI assistance, and an increasingly concerning number of browser tabs.
+No corporate buzzwords. No fake 10x engineer energy. Just randoms, several terminals, AI assistance, and an increasingly concerning number of browser tabs.
 
 ---
 
@@ -68,36 +60,35 @@ No corporate buzzwords. No fake 10x engineer energy. Just one guy, several termi
 
 ---
 
-## 🧰 My Digital Toolbox
+## 🧰 My Tools
 
 <div align="center">
 
-### 🧠 Languages That Have Personally Humbled Me
+### 🧠 Langs
 
 <img src="https://skillicons.dev/icons?i=python,ts,js,cpp,c,bash&theme=dark" />
 
-### 🖥️ Systems I Occasionally Convince to Work
+### 🖥️ Systems
 
 <img src="https://skillicons.dev/icons?i=linux,docker,git,github&theme=dark" />
 
-### 🌐 Things I Build Instead of Finishing Other Things
+### 🌐 Framework
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,supabase,vite&theme=dark" />
 
 </div>
 
-Also familiar with Wireshark, Cisco Packet Tracer, MQTT, radio propagation, networking fundamentals, and the deeply spiritual experience of troubleshooting DNS.
+Also familiar with Wireshark, Cisco Packet Tracer, networking fundamentals, and the deeply spiritual experience of troubleshooting DNS.
 
 **Favorite debugging strategies:**
 - Restart the service.
 - Check the logs.
 - Ask AI for a second opinion.
 - Blame DNS (sometimes correctly).
-- Stare at the screen until the bug gets embarrassed and leaves.
 
 ---
 
-## 📡 Telecommunications: Because Apparently Regular Problems Were Too Easy
+## 📡 Telecommunications: Because Apparently Regular Problems Were Too Easy (im dumb)
 
 I study Telecommunications Engineering at ITS Surabaya.
 
@@ -110,12 +101,6 @@ Current side quests include:
 - 🐧 Keeping Linux servers alive through sheer determination.
 - 🤖 Exploring Federated Learning and Continual Learning.
 - 🔬 Doing research while trying to remember what I named my variables.
-
-**Signal strength:** Depends on where I sit.
-
-**Mental bandwidth:** Shared with 47 open tabs.
-
-**Packet loss:** Emotionally, 3–5 business days.
 
 ---
 
@@ -135,19 +120,6 @@ Current side quests include:
 <img src="https://ghchart.rshah.org/38bdf8/rhaffle87" alt="Contribution Graph" width="95%" />
 
 </div>
-
-<details>
-<summary>🕵️ Click here for absolutely classified information</summary>
-
-- Yes, I have Googled an error before reading the error.
-- Yes, I have fixed a bug and immediately introduced a new one.
-- Yes, I have asked AI to fix something and had to fix its fix.
-- Yes, I have said "last commit" more than once.
-- No, I do not know why that one service works. Please don't restart it.
-- The code is self-documenting. (It is not.)
-- If everything works, I probably forgot to check something.
-
-</details>
 
 ---
 
@@ -170,10 +142,8 @@ Current side quests include:
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,15,24,30&height=100&section=footer" width="100%" alt="Footer Banner" />
 
-### Bro built different. Probably AI-assisted.
+<sub>100% responsible for the commits.</sub>
 
-<sub>25% human. 75% AI. 100% responsible for the commits.</sub>
-
-<sub>© Rafli Alif — No bugs were fixed in the making of this README. They were merely relocated.</sub>
+<sub>© Rafli Alif </sub>
 
 </div>
